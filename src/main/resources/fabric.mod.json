@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "lgbt-dragons",
+	"version": "${version}",
+	"name": "LGBT Dragons",
+	"description": "Changes Ender dragon to be more LGBT themed",
+	"authors": [
+		"Stamer"
+	],
+	"contact": {
+		"sources": "https://github.com/Stamer-programer/LGBT-Dragons-Mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/lgbt-dragons/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.lgbtdragons.LgbtDragons"
+		]
+	},
+	"mixins": [
+		"lgbt-dragons.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
